@@ -8,7 +8,7 @@ Gold orbs pay triple. Never touch a storm.
 
 Entry for **Cloud9 × JetBrains: Sky's the Limit Hackathon 2026 — Category 3: Event Mini Game.**
 
-▶ **Play:** `<GitHub Pages link>` · 🎬 **Demo video:** `<YouTube link>`
+▶ **Play:** https://website-builds.github.io/cloudbreak/ · 🎬 **Demo video:** `<YouTube link>`
 
 ---
 

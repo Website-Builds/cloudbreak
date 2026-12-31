@@ -46,8 +46,8 @@ Evidence: the `.idea/` (and `.junie/` or `.air/` if created) folder is committed
 
 ## 6. Links
 
-- Repo: `<https://github.com/<you>/cloudbreak>`
-- Play: `<https://<you>.github.io/cloudbreak/>`
+- Repo: https://github.com/Website-Builds/cloudbreak
+- Play: https://website-builds.github.io/cloudbreak/
 - Demo video (YouTube, public, under 3 min): `<link>`
 
 ## 7. Bonus: Best AI-Powered Workflow Story (optional, $1,000)
